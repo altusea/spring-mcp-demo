@@ -6,7 +6,7 @@ import org.springframework.web.reactive.function.client.WebClient;
 
 public class McpClientTest {
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
         var webClientBuilder = WebClient.builder();
         var clientTransport = WebFluxSseClientTransport.builder(webClientBuilder)
                 .build();

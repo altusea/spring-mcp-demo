@@ -12,7 +12,7 @@ public class Helper {
         return dotenv.get("DEEPSEEK_API_KEY");
     }
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
         System.out.println(getDeepseekKey());
     }
 }

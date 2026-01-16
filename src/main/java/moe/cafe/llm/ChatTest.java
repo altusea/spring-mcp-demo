@@ -7,7 +7,7 @@ import org.springframework.ai.deepseek.api.DeepSeekApi;
 
 public class ChatTest {
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
         var deepseekApi = DeepSeekApi.builder()
                 .baseUrl("https://api.deepseek.com")
                 .apiKey(Helper.getDeepseekKey())

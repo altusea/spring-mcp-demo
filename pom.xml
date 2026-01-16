@@ -9,8 +9,8 @@
     <version>2026.1.0</version>
 
     <properties>
-        <maven.compiler.source>24</maven.compiler.source>
-        <maven.compiler.target>24</maven.compiler.target>
+        <maven.compiler.source>25</maven.compiler.source>
+        <maven.compiler.target>25</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 <!--        <jackson.version>2.19.2</jackson.version>-->
         <spring-ai.version>1.1.2</spring-ai.version>
